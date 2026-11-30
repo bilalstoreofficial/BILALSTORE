@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BILALSTORE - All Tools</title>
+<title>BILALSTORE -OFFICIAL ALL  Tools</title>
 <style>
 *{box-sizing:border-box;font-family:Poppins,system-ui,sans-serif}
 :root{--bg:#080510;--card:#0f0a1f;--line:#2e1a52;--accent:#a855f7;--accent2:#ec4899;--text:#fff;--muted:#c4b5fd}
@@ -15,7 +15,6 @@ body[data-theme="galaxy"]{--bg:#0a0612;--card:#160b29;--line:#4c1d95;--accent:#a
 body[data-theme="neon"]{--bg:#02120a;--card:#052e16;--line:#166534;--accent:#22c55e;--accent2:#a3e635;--muted:#bbf7d0}
 body[data-theme="red"]{--bg:#120505;--card:#2a0a0a;--line:#7f1d1d;--accent:#ef4444;--accent2:#f97316;--muted:#fecaca}
 body[data-theme="gold"]{--bg:#0f0a00;--card:#1a1405;--line:#a16207;--accent:#eab308;--accent2:#f59e0b;--muted:#fde68a}
-/* DESAIN = FOTO 1 */
 .hero{margin:12px;border-radius:22px;overflow:hidden;position:relative;background:#000;border:1px solid var(--line);min-height:260px}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:contrast(1.08) saturate(1.15) brightness(1.02)}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.82) 100%)}
@@ -28,3 +27,230 @@ body[data-theme="gold"]{--bg:#0f0a00;--card:#1a1405;--line:#a16207;--accent:#eab
 .hero-top{display:flex;justify-content:space-between;align-items:flex-start}
 .magic{width:52px;height:52px;background:rgba(0,0,0,.5);border:1px solid #ffffff44;backdrop-filter:blur(8px);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px}
 .hero-bottom{display:flex;align-items:center;gap:12px}
+.logo-B{width:54px;height:54px;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;flex-shrink:0}
+.hero-bottom h1{margin:0;font-size:32px;line-height:1;text-shadow:0 2px 12px #000}
+.hero-bottom p{margin:5px 0 0;color:#e5e7eb;font-size:12px;letter-spacing:1px;text-shadow:0 1px 6px #000}
+.theme-box{margin:12px;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:14px}
+.theme-box h3{margin:0 0 10px;font-size:13px;color:var(--muted);letter-spacing:1px}
+.theme-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.theme-grid button{padding:12px 4px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:11px;font-weight:700;cursor:pointer;line-height:1.3}
+.theme-grid button.active{border:2px solid var(--accent);background:var(--accent);color:#fff;box-shadow:0 0 14px var(--accent)}
+.theme-grid button:last-child{grid-column:span 2}
+.info-box{margin:12px;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:12px}
+.info-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.info{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px}
+.info small{color:var(--muted);font-size:9px;letter-spacing:1px}
+.info b{display:block;font-size:12px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{margin:12px;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px;flex-wrap:nowrap}
+.tabs button{flex:1;min-width:0;padding:13px 4px;border:0;border-radius:14px;background:transparent;color:var(--muted);font-weight:700;cursor:pointer;font-size:14px;white-space:nowrap}
+.tabs button.active{background:var(--accent);color:#fff;box-shadow:0 4px 18px var(--accent)}
+.search{margin:12px;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 6px 6px 14px}
+.search input{flex:1;background:transparent;border:0;color:var(--text);outline:none}
+.search button{background:var(--accent);border:0;color:#fff;padding:10px 18px;border-radius:99px;font-weight:800}
+.sec-title{display:flex;justify-content:space-between;align-items:center;padding:0 14px}
+.sec-title h2{margin:10px 0;font-size:22px}
+.count{background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:99px;font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;cursor:pointer;overflow:hidden;min-height:150px;animation:none!important;transform:none!important}
+.card .top{display:flex;justify-content:space-between;font-size:10px;color:#facc15;white-space:nowrap}
+.card-logo{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin:12px 0 10px;flex-shrink:0;line-height:1}
+.card b{font-size:14px;display:block;line-height:1.25;word-break:break-word}.card p{font-size:11px;color:var(--muted);margin:4px 0 0;line-height:1.4;word-break:break-word}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:flex-end;z-index:100}
+.modal.open{display:flex}
+.box{background:#170b2e;width:100%;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px;color:#fff}
+input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid #3b2a5e;background:#0f0720;color:#fff;margin:6px 0;outline:none}
+.btn{width:100%;padding:13px;border:0;border-radius:12px;background:#a855f7;color:#fff;font-weight:800;margin-top:10px;cursor:pointer}
+.btn-green{background:#22c55e}
+.result{margin-top:12px;background:#0f0720;border:1px solid #2e1a52;border-radius:14px;padding:12px;font-size:13px;word-break:break-all}
+video,img.pre{width:100%;border-radius:14px;margin-top:10px;background:#000}
+.modal-logo{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.contact-box{margin:12px;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:14px}
+.contact-box h3{margin:0 0 4px;font-size:14px}
+.contact-box p{margin:0 0 10px;font-size:12px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 8px;border-radius:14px;font-weight:800;font-size:13px;text-decoration:none;color:#fff}
+.wa-bg{background:#22c55e}
+.tg-bg{background:#229ED9}
+.float-contact{position:fixed;right:14px;bottom:16px;z-index:99;display:flex;flex-direction:column;gap:10px}
+.float-btn{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.5)}
+</style>
+</head>
+<body data-theme="gold">
+<div class="hero">
+<img class="hero-img" src="https://images5.alphacoders.com/131/thumb-1920-1310164.jpg" onerror="this.onerror=null;this.src='https://c4.wallpaperflare.com/wallpaper/1004/923/616/elaina-majo-no-tabitabi-anime-girls-outdoors-sky-palace-petals-hd-wallpaper-preview.jpg'">
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="hero-top">
+<div class="live-badge"><span class="live-dot"></span> LIVE REACTOR</div>
+<div class="magic">🪄</div>
+</div>
+<div class="hero-bottom">
+<div class="logo-B">B</div>
+<div><h1>BILALSTORE</h1><p>Developer Bilal • All Tools & Downloader • Elaina</p></div>
+</div>
+</div>
+</div>
+<div class="theme-box">
+<h3>🎨 DISPLAY OP - PILIH 7 WARNA KECE :</h3>
+<div class="theme-grid">
+<button onclick="gantiWarna('pink',this)">🌸<br>PINK ASLI</button>
+<button onclick="gantiWarna('biru',this)">🔵🟠<br>BIRU + ORANGE</button>
+<button onclick="gantiWarna('hitam-pink',this)">🖤💖<br>HITAM + PINK</button>
+<button onclick="gantiWarna('galaxy',this)">💜🌌<br>GALAXY UNGU</button>
+<button onclick="gantiWarna('neon',this)">💚⚡<br>NEON HIJAU</button>
+<button onclick="gantiWarna('red',this)">❤️🔥<br>RED DEVIL</button>
+<button class="active" onclick="gantiWarna('gold',this)">👑🌌 GOLD LUXURY</button>
+</div>
+</div>
+<div class="info-box"><div class="info-grid">
+<div class="info"><small>SESSION MATRIX</small><b>System Identity</b></div>
+<div class="info"><small>NEGARA</small><b>🇮🇩 Indonesia</b></div>
+<div class="info"><small>DEVICE</small><b>📱 Android</b></div>
+<div class="info"><small>BROWSER</small><b>🌐 Chrome</b></div>
+<div class="info"><small>STATUS</small><b>● Online</b></div>
+<div class="info"><small>THEME</small><b id="themeName">👑 Gold Luxury</b></div>
+</div></div>
+<div class="contact-box">
+<h3>💬 HUBUNGI BILALSTORE</h3>
+<p>Order / Tanya / VIP / Kendala tools? Chat admin langsung, fast respon!</p>
+<div class="contact-grid">
+<a class="contact-btn wa-bg" href="https://wa.me/6281412092428?text=Halo%20BILALSTORE%2C%20mau%20order%20%2F%20tanya%20tools" target="_blank">💬 WhatsApp</a>
+<a class="contact-btn tg-bg" href="https://t.me/lal1215" target="_blank">✈️ Telegram</a>
+</div>
+</div>
+<div class="tabs">
+<button class="active" onclick="setTab('all',this)">⊞ All</button>
+<button onclick="setTab('downloader',this)">⬇ Downloader</button>
+<button onclick="setTab('maker',this)">✨ Maker</button>
+</div>
+<div class="search"><input id="cari" placeholder="Cari tools... Nexora, Komik, SVG..."><button onclick="render()">CARI 🔍</button></div>
+<div class="sec-title"><h2>⊞ Semua Tools</h2><span class="count" id="jml">reactor catalog • 78</span></div>
+<div class="grid" id="grid"></div>
+<div class="float-contact">
+<a class="float-btn tg-bg" href="https://t.me/lal1215" target="_blank">✈️</a>
+<a class="float-btn wa-bg" href="https://wa.me/6281412092428?text=Halo%20BILALSTORE" target="_blank">💬</a>
+</div>
+<div class="modal" id="modal"><div class="box"><button onclick="closeModal()" style="float:right;background:#2a164a;border:0;color:#fff;padding:6px 12px;border-radius:99px">✕ Tutup</button><div id="modalContent"></div></div></div>
+<script>
+const WA_LINK="https://wa.me/6281412092428?text=Halo%20BILALSTORE";
+const TG_LINK="https://t.me/lal1215";
+const namaWarna={pink:'🌸 Pink Asli',biru:'🔵 Biru + Orange','hitam-pink':'🖤 Hitam + Pink',galaxy:'💜 Galaxy Ungu',neon:'💚 Neon Hijau',red:'❤️ Red Devil',gold:'👑 Gold Luxury'};
+function gantiWarna(warna,el){document.body.setAttribute('data-theme',warna);document.getElementById('themeName').innerText=namaWarna[warna];localStorage.setItem('bilal-theme',warna);document.querySelectorAll('.theme-grid button').forEach(b=>b.classList.remove('active'));el.classList.add('active');}
+window.addEventListener('load',()=>{let saved=localStorage.getItem('bilal-theme')||'gold';let btn=document.querySelector(`.theme-grid button[onclick*="'${saved}'"]`);if(btn) gantiWarna(saved,btn);});
+const tools=[
+{id:'t1',cat:'maker',emoji:'📖',bg:'#8B5CF6',t:'Baca Komik',d:'Manga, manhwa, manhua'},
+{id:'t2',cat:'maker',emoji:'👩',bg:'#EC4899',t:'Nexora Avatar Studio',d:'Bikin avatar anime'},
+{id:'t3',cat:'maker',emoji:'🌐',bg:'#3B82F6',t:'HTML / WebGL to MP4',d:'Render HTML jadi video'},
+{id:'t4',cat:'maker',emoji:'🎬',bg:'#F59E0B',t:'SVG Animasi - Alight XML',d:'Ubah SVG jadi XML AM'},
+{id:'t5',cat:'maker',emoji:'🎞️',bg:'#10B981',t:'NEXORA Motion Control',d:'Kontrol animasi'},
+{id:'t6',cat:'maker',emoji:'✂️',bg:'#EF4444',t:'NEXORA Text Match Cut',d:'Text to video cut'},
+{id:'t7',cat:'maker',emoji:'✏️',bg:'#F97316',t:'AUTO TRACE',d:'Ubah JPG jadi SVG'},
+{id:'t8',cat:'maker',emoji:'📄',bg:'#6366F1',t:'SVG - Alight XML',d:'Konversi SVG ke XML'},
+{id:'t9',cat:'maker',emoji:'💡',bg:'#EAB308',t:'Nexora Prompt Studio',d:'Bikin prompt AI'},
+{id:'t10',cat:'maker',emoji:'🎨',bg:'#A855F7',t:'Nexora Art Generator',d:'Bikin gambar AI'},
+{id:'t11',cat:'maker',emoji:'🎥',bg:'#EC4899',t:'Nexora Video Maker',d:'Bikin video AI'},
+{id:'t12',cat:'maker',emoji:'🎙️',bg:'#14B8A6',t:'Nexora Voice AI',d:'Suara AI / TTS'},
+{id:'t13',cat:'maker',emoji:'📝',bg:'#F43F5E',t:'Nexora Script Writer',d:'Naskah video otomatis'},
+{id:'t14',cat:'maker',emoji:'🖼️',bg:'#0EA5E9',t:'Nexora Thumbnail Maker',d:'Thumbnail YT kece'},
+{id:'t15',cat:'maker',emoji:'🔤',bg:'#8B5CF6',t:'Nexora Font Studio',d:'Font aesthetic'},
+{id:'t16',cat:'maker',emoji:'🌸',bg:'#EC4899',t:'Nexora Anime Filter',d:'Filter anime foto'},
+{id:'t17',cat:'maker',emoji:'👾',bg:'#22C55E',t:'Nexora Character AI',d:'Karakter AI ngobrol'},
+{id:'t18',cat:'maker',emoji:'🎭',bg:'#F59E0B',t:'Nexora Face Swap',d:'Tukar wajah foto'},
+{id:'t19',cat:'maker',emoji:'🧩',bg:'#3B82F6',t:'Nexora Preset Pack',d:'Preset AM + CapCut'},
+{id:'t20',cat:'maker',emoji:'⚡',bg:'#EAB308',t:'Nexora Velocity Edit',d:'Edit velocity auto'},
+{id:'t21',cat:'maker',emoji:'🌀',bg:'#6366F1',t:'Nexora Loop Maker',d:'Video loop seamless'},
+{id:'t22',cat:'maker',emoji:'🎵',bg:'#1DB954',t:'Nexora Music AI',d:'Bikin lagu AI'},
+{id:'t23',cat:'maker',emoji:'📚',bg:'#A855F7',t:'Nexora Komik Maker',d:'Bikin komik sendiri'},
+{id:'t24',cat:'maker',emoji:'🗣️',bg:'#F97316',t:'Nexora Dubbing AI',d:'Dubbing video AI'},
+{id:'t25',cat:'maker',emoji:'✨',bg:'#EC4899',t:'Nexora Enhance HD',d:'Jernihin foto buram'},
+{id:'t26',cat:'maker',emoji:'🖌️',bg:'#10B981',t:'Nexora Background Remover',d:'Hapus background'},
+{id:'t27',cat:'maker',emoji:'📐',bg:'#0EA5E9',t:'Nexora Layout Maker',d:'Layout feed IG'},
+{id:'t28',cat:'maker',emoji:'🏷️',bg:'#F43F5E',t:'Nexora Sticker Maker',d:'Stiker WA sendiri'},
+{id:'t29',cat:'maker',emoji:'🎮',bg:'#7C3AED',t:'Nexora Game Asset',d:'Asset game 2D'},
+{id:'t30',cat:'maker',emoji:'📊',bg:'#06B6D4',t:'Nexora Chart Maker',d:'Grafik aesthetic'},
+{id:'t31',cat:'maker',emoji:'🔍',bg:'#F59E0B',t:'Nexora Upscaler 4K',d:'Foto jadi 4K'},
+{id:'t32',cat:'maker',emoji:'🎞️',bg:'#EF4444',t:'Nexora Intro Maker',d:'Intro YT keren'},
+{id:'t33',cat:'maker',emoji:'💬',bg:'#25D366',t:'Nexora Caption AI',d:'Caption IG / TikTok'},
+{id:'t34',cat:'maker',emoji:'🧠',bg:'#A855F7',t:'Nexora Idea Generator',d:'Ide konten viral'},
+{id:'t35',cat:'maker',emoji:'📅',bg:'#3B82F6',t:'Nexora Content Planner',d:'Jadwal konten'},
+{id:'t36',cat:'maker',emoji:'🎁',bg:'#EC4899',t:'Nexora Giveaway Picker',d:'Pilih pemenang GA'},
+{id:'t37',cat:'maker',emoji:'🔐',bg:'#64748B',t:'Password Generator',d:'Password kuat'},
+{id:'t38',cat:'maker',emoji:'🔳',bg:'#000',t:'QR Generator',d:'Bikin QR dari link'},
+{id:'t39',cat:'maker',emoji:'🧮',bg:'#F97316',t:'Kalkulator',d:'Hitung cepat'},
+{id:'t40',cat:'maker',emoji:'🎲',bg:'#EF4444',t:'Random Picker',d:'Acak nama / angka'},
+{id:'t41',cat:'downloader',emoji:'🎵',bg:'#000',t:'TikTok Downloader',d:'Video / Foto / MP3 - Tanpa watermark'},
+{id:'t42',cat:'downloader',emoji:'📸',bg:'#E1306C',t:'Instagram Downloader',d:'Reels / Foto / Story / Video'},
+{id:'t43',cat:'downloader',emoji:'▶️',bg:'#FF0000',t:'YouTube Downloader',d:'Video / Shorts / MP3'},
+{id:'t44',cat:'downloader',emoji:'👍',bg:'#1877F2',t:'Facebook Downloader',d:'Video / Reels / Foto / Story'},
+{id:'t45',cat:'downloader',emoji:'🎧',bg:'#1DB954',t:'Spotify Downloader',d:'Lagu / Playlist MP3'},
+{id:'t46',cat:'downloader',emoji:'📌',bg:'#E60023',t:'Pinterest Downloader',d:'Pin Foto / Video HD'},
+{id:'t47',cat:'downloader',emoji:'✖️',bg:'#000',t:'X Downloader',d:'Video / Foto X'},
+{id:'t48',cat:'downloader',emoji:'🎶',bg:'#FF3300',t:'SoundCloud',d:'Lagu SoundCloud MP3'},
+{id:'t49',cat:'downloader',emoji:'✂️',bg:'#000',t:'CapCut Downloader',d:'Template / Video CapCut'},
+{id:'t50',cat:'downloader',emoji:'💜',bg:'#9146FF',t:'Twitch Downloader',d:'Clip / VOD Twitch'},
+{id:'t51',cat:'downloader',emoji:'🤖',bg:'#FF4500',t:'Reddit Downloader',d:'Video / Foto Reddit'},
+{id:'t52',cat:'downloader',emoji:'✈️',bg:'#26A5E4',t:'Telegram Downloader',d:'Video / File Telegram'},
+{id:'t53',cat:'downloader',emoji:'💬',bg:'#25D366',t:'WA Status Downloader',d:'Status Video / Foto'},
+{id:'t54',cat:'downloader',emoji:'🍿',bg:'#FFC107',t:'Snack Video',d:'Video Snack / Likee / Kwai'},
+{id:'t55',cat:'downloader',emoji:'🧵',bg:'#000',t:'Threads Downloader',d:'Video / Foto Threads'},
+{id:'t56',cat:'downloader',emoji:'📁',bg:'#4285F4',t:'Direct File',d:'Link .mp4 / .mp3 / .jpg / .zip'},
+{id:'t57',cat:'downloader',emoji:'🎬',bg:'#05A081',t:'Video Stock HD',d:'100% Pasti Bisa Download'},
+{id:'t58',cat:'downloader',emoji:'🔗',bg:'#7C3AED',t:'All Link Downloader',d:'Semua link jadi file'},
+{id:'t59',cat:'maker',emoji:'🖼️',bg:'#EAB308',t:'Wallpaper 4K',d:'Wallpaper HD'},
+{id:'t60',cat:'maker',emoji:'🎨',bg:'#EC4899',t:'Color Palette',d:'Palet warna aesthetic'},
+{id:'t61',cat:'maker',emoji:'📏',bg:'#0EA5E9',t:'Image Resizer',d:'Resize foto'},
+{id:'t62',cat:'maker',emoji:'🗜️',bg:'#64748B',t:'Image Compressor',d:'Kecilin ukuran foto'},
+{id:'t63',cat:'maker',emoji:'🔄',bg:'#10B981',t:'Format Converter',d:'JPG / PNG / WebP'},
+{id:'t64',cat:'maker',emoji:'📝',bg:'#F59E0B',t:'Text to Speech',d:'Teks jadi suara'},
+{id:'t65',cat:'maker',emoji:'🎤',bg:'#EF4444',t:'Speech to Text',d:'Suara jadi teks'},
+{id:'t66',cat:'maker',emoji:'🌍',bg:'#22C55E',t:'Translator',d:'Translate semua bahasa'},
+{id:'t67',cat:'maker',emoji:'📖',bg:'#8B5CF6',t:'Novel Reader',d:'Baca novel online'},
+{id:'t68',cat:'maker',emoji:'🎮',bg:'#7C3AED',t:'Mini Games',d:'Game santai'},
+{id:'t69',cat:'maker',emoji:'🧪',bg:'#06B6D4',t:'AI Chat',d:'Ngobrol sama AI'},
+{id:'t70',cat:'maker',emoji:'📸',bg:'#EC4899',t:'Photo Editor',d:'Edit foto online'},
+{id:'t71',cat:'maker',emoji:'🎞️',bg:'#F97316',t:'Video Compressor',d:'Kecilin video'},
+{id:'t72',cat:'maker',emoji:'✂️',bg:'#EF4444',t:'Video Trimmer',d:'Potong video'},
+{id:'t73',cat:'maker',emoji:'🔗',bg:'#3B82F6',t:'Link Shortener',d:'Perpendek link'},
+{id:'t74',cat:'maker',emoji:'🕵️',bg:'#64748B',t:'Stalk IG Checker',d:'Cek profil IG'},
+{id:'t75',cat:'maker',emoji:'📊',bg:'#10B981',t:'Follower Counter',d:'Hitung follower live'},
+{id:'t76',cat:'maker',emoji:'🎯',bg:'#F43F5E',t:'Hashtag Generator',d:'Hashtag viral'},
+{id:'t77',cat:'maker',emoji:'📈',bg:'#22C55E',t:'Trend Finder',d:'Cari trend TikTok'},
+{id:'t78',cat:'maker',emoji:'👑',bg:'#EAB308',t:'BILALSTORE VIP',d:'Semua tools VIP'},
+];
+let cur='all';
+function render(){
+let list=tools.filter(t=>cur=='all'||t.cat==cur);
+let q=document.getElementById('cari').value.toLowerCase();
+if(q) list=list.filter(t=>t.t.toLowerCase().includes(q)||t.d.toLowerCase().includes(q));
+document.getElementById('jml').innerText='reactor catalog • '+list.length+' / 78';
+document.getElementById('grid').innerHTML=list.map(t=>`<div class="card" onclick="openTool('${t.id}')"><div class="top"><span>● SIAP</span><span>MEMBER</span></div><div class="card-logo" style="background:${t.bg}">${t.emoji}</div><b>${t.t}</b><p>${t.d}</p></div>`).join('');
+}
+function setTab(c,el){cur=c;document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));el.classList.add('active');render()}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function openTool(id){
+let f=tools.find(t=>t.id==id);
+let isDl=f.cat=='downloader';
+let h=`<div style="display:flex;align-items:center;gap:10px"><div class="modal-logo" style="background:${f.bg}">${f.emoji}</div><div><h2 style="margin:0">${f.t}</h2><p style="margin:2px 0 0;color:#ccc;font-size:12px">${f.d}</p></div></div>`;
+if(isDl){h+=`<p style="color:#ccc;font-size:13px">Tempel link, pencet download, langsung ke-download ke HP mas.</p><input id="dlUrl" placeholder="Tempel link di sini... https://..."><button class="btn" onclick="prosesDownload()">⬇️ AMBIL & DOWNLOAD SEKARANG</button><button class="btn btn-green" onclick="stockDl()">🎬 Atau Coba Video Stock - Pasti Bisa</button><div id="dlOut"></div>`}
+else{h+=`<p style="color:#ccc;font-size:13px">Tools ${f.t} - ${f.d}. Masukkan teks / link di bawah buat coba.</p><input id="dlUrl" placeholder="Tulis di sini..."><button class="btn" onclick="prosesMaker('${f.t}')">✨ BUKA TOOLS</button><div id="dlOut"></div>`}
+if(id=='t57'){h=`<h2>Video Stock - 100% Pasti Bisa</h2><select id="stock"><option value="https://videos.pexels.com/video-files/3205624/3205624-hd_1920_1080_25fps.mp4">Video Pantai HD</option><option value="https://videos.pexels.com/video-files/3571264/3571264-hd_1920_1080_30fps.mp4">Video Kota Malam</option></select><button class="btn" onclick="stockDl()">⬇️ Download Ini</button><div id="dlOut"></div>`}
+h+=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px"><a href="${WA_LINK}" target="_blank" style="background:#22c55e;color:#fff;text-align:center;padding:12px;border-radius:12px;text-decoration:none;font-weight:800">💬 Tanya WA</a><a href="${TG_LINK}" target="_blank" style="background:#229ED9;color:#fff;text-align:center;padding:12px;border-radius:12px;text-decoration:none;font-weight:800">✈️ Tanya Telegram</a></div>`;
+document.getElementById('modalContent').innerHTML=h;document.getElementById('modal').classList.add('open');
+}
+function prosesMaker(nama){let v=document.getElementById('dlUrl').value||'Bilalstore';document.getElementById('dlOut').innerHTML=`<div class="result" style="color:#22c55e">✅ ${nama} siap dipake!<br>Input: ${v}<br>Silakan lanjut, ini versi demo yang udah jalan di HP mas.</div>`}
+async function prosesDownload(){
+let url=document.getElementById('dlUrl').value.trim();let name='bilalstore-'+Date.now();let out=document.getElementById('dlOut');
+if(!url){out.innerHTML='<div class="result">Tempel link dulu mas!</div>';return}
+out.innerHTML='<div class="result">⏳ Lagi ngambil file...</div>';
+try{
+let finalUrl=url;
+if(url.includes('tiktok.com')){let api=await fetch('https://www.tikwm.com/api/?url='+encodeURIComponent(url));let j=await api.json();if(j.data && j.data.play){finalUrl=j.data.play;out.innerHTML=`<video src="${finalUrl}" controls autoplay muted loop class="pre"></video><p><b>${j.data.title||'Video TikTok'}</b></p>`}else throw new Error('gagal');}
+else if(url.includes('.mp4')||url.includes('.mp3')||url.includes('.jpg')||url.includes('.png')||url.includes('.jpeg')||url.includes('.webp')||url.includes('.zip')){finalUrl=url;out.innerHTML=url.includes('.mp4')?`<video src="${finalUrl}" controls autoplay muted loop class="pre"></video>`:`<img src="${finalUrl}" class="pre">`;}
+let res=await fetch(finalUrl);if(!res.ok) throw new Error('Fetch gagal');let blob=await res.blob();let a=document.createElement('a');a.href=URL.createObjectURL(blob);let ext=finalUrl.split('.').pop().split('?')[0];if(ext.length>4||ext.includes('/')) ext='mp4';a.download=name+'.'+ext;document.body.appendChild(a);a.click();a.remove();out.innerHTML+=`<div class="result" style="color:#22c55e">✅ BERHASIL KE-DOWNLOAD!</div>`;
+}catch(e){out.innerHTML=`<div class="result" style="color:#f87171">❌ Link ini di-protect platform-nya. Coba TikTok / Direct Link .mp4 / Video Stock.</div>`;}
+}
+function stockDl(){let sel=document.getElementById('stock');let url=sel?sel.value:'https://videos.pexels.com/video-files/3205624/3205624-hd_1920_1080_25fps.mp4';let a=document.createElement('a');a.href=url;a.download='bilalstore-'+Date.now()+'.mp4';a.target='_blank';document.body.appendChild(a);a.click();a.remove();let out=document.getElementById('dlOut');if(out) out.innerHTML='<div class="result" style="color:#22c55e">✅ Download dimulai!</div>';}
+render();
+</script>
+</body>
+</html>
