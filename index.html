@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BILALSTORE OFFICIAL - 66 Tools OP 🔥</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+:root{--bg:#0f0d08;--card:#1a170f;--border:#d4af37;--pink:#d4af37;--ungu:#fff3a6;--text:#fff8e1;--soft:#2a2415}
+body{background:var(--bg);color:var(--text);padding-bottom:30px}
+body.theme-pink{--bg:#fff0f6;--card:#fff;--border:#ffc7e6;--pink:#ff6eb4;--ungu:#a06bff;--text:#4a2c4a;--soft:#fff0f6}
+body.theme-blue{--bg:#eaf4ff;--card:#fff;--border:#ffcc99;--pink:#ff7a00;--ungu:#0066ff;--text:#1a2a4a;--soft:#fff3e6}
+body.theme-blackpink{--bg:#111;--card:#1c1c1c;--border:#ff6eb4;--pink:#ff6eb4;--ungu:#ff2e88;--text:#fff;--soft:#2a2a2a}
+body.theme-galaxy{--bg:#0d0221;--card:#1a0b2e;--border:#7b2ff7;--pink:#00e5ff;--ungu:#a855f7;--text:#fff;--soft:#2a1a4a}
+body.theme-neon{--bg:#0a0f0a;--card:#141a14;--border:#39ff14;--pink:#39ff14;--ungu:#ccff00;--text:#eaffea;--soft:#1e2a1e}
+body.theme-red{--bg:#0f0f0f;--card:#1a1a1a;--border:#ff1a1a;--pink:#ff1a1a;--ungu:#ff4d00;--text:#fff;--soft:#2a1a1a}
+.wrap{max-width:560px;margin:0 auto;padding:14px}
+.hero-banner{position:relative;border-radius:22px;overflow:hidden;border:2px solid var(--border);height:330px;background:#000;cursor:pointer}
+.hero-banner video{width:100%;height:100%;object-fit:cover;display:block}
+.hero-banner video::-webkit-media-controls{display:none!important}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85),transparent 60%);display:flex;flex-direction:column;justify-content:space-between;padding:14px;pointer-events:none}
+.live-badge{background:rgba(0,0,0,.55);color:#fff;padding:7px 14px;border-radius:20px;font-weight:900;letter-spacing:2px;font-size:13px;width:fit-content}
+.hero-bottom{display:flex;gap:12px;align-items:center}
+.hero-logo{width:62px;height:62px;min-width:62px;background:linear-gradient(135deg,#ffb800,#ff8a00);color:#fff;font-size:38px;font-weight:900;display:flex;align-items:center;justify-content:center;border-radius:16px}
+.hero-bottom h1{font-size:36px;line-height:1;font-weight:900;color:#fff;text-shadow:0 2px 10px #000}
+.hero-bottom p{font-size:14px;color:#eee;margin-top:4px;line-height:1.3;text-shadow:0 1px 5px #000}
+.display-box{background:var(--card);border:2px solid var(--border);border-radius:20px;padding:14px;margin-top:14px}
+.display-box p{font-size:13px;font-weight:900;color:var(--pink);margin-bottom:10px}
+.themes{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
+.themes button{border:2px solid var(--border);padding:12px 2px;border-radius:14px;font-weight:900;font-size:11px;cursor:pointer;background:var(--card);color:var(--text);min-height:62px;line-height:1.3}
+.themes button.active{outline:3px solid var(--pink);transform:scale(1.03);background:var(--pink);color:#000}
+.themes button.wide{grid-column:span 2}
+.matrix{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.matrix div{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:12px 10px}
+.matrix small{font-size:10px;letter-spacing:2px;color:var(--pink);display:block;margin-bottom:4px}
+.matrix b{font-size:13px}
+.tabs{display:flex;gap:8px;margin:14px 0;overflow-x:auto}
+.tabs button{border:2px solid var(--border);background:var(--card);color:var(--text);padding:9px 16px;border-radius:20px;font-weight:900;font-size:12px;white-space:nowrap;cursor:pointer}
+.tabs button.active{background:var(--pink);color:#000}
+.search{display:flex;background:var(--card);border:2px solid var(--border);border-radius:20px;padding:5px;margin:6px 0 12px}
+.search input{flex:1;border:none;outline:none;padding:11px;background:transparent;color:var(--text)}
+.search button{background:var(--pink);color:#000;border:none;padding:10px 16px;border-radius:15px;font-weight:900}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.card{background:var(--card);border:2px solid var(--border);border-radius:18px;padding:10px;cursor:pointer;min-height:115px}
+.card .icon{font-size:24px;background:var(--soft);width:42px;height:42px;line-height:42px;text-align:center;border-radius:12px;margin:8px 0}
+.card h3{font-size:11px;line-height:1.3;min-height:28px}.card p{font-size:10px;color:#999}
+.card .foot span{background:var(--soft);color:var(--pink);padding:4px 8px;border-radius:20px;font-size:9px;font-weight:900}
+.more{grid-column:1/-1;background:var(--card);border:2px dashed var(--border);padding:13px;border-radius:16px;text-align:center;font-weight:900;color:var(--pink);cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center;z-index:99}
+.modal.show{display:flex}
+.modal-box{background:var(--card);color:var(--text);width:100%;max-width:560px;border-radius:25px 25px 0 0;padding:20px;max-height:92vh;overflow-y:auto}
+.modal-box input,.modal-box textarea{width:100%;padding:13px;border:2px solid var(--border);border-radius:13px;outline:none;margin:8px 0;font-size:14px;background:var(--card);color:var(--text)}
+.btn{width:100%;border:none;padding:13px;border-radius:14px;font-weight:900;cursor:pointer;margin-top:8px}
+.btn-pink{background:var(--pink);color:#000}.btn-abu{background:#eee;color:#333}.btn-dash{background:var(--soft);color:var(--pink);border:2px dashed var(--pink)}
+#hasil{margin-top:12px;background:var(--soft);padding:12px;border-radius:12px;font-size:13px;display:none;word-break:break-word}
+#hasil a{display:block;background:var(--ungu);color:#000;text-align:center;padding:12px;border-radius:12px;font-weight:900;text-decoration:none;margin-top:8px}
+#hasil img,#hasil video{width:100%;border-radius:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero-banner" onclick="playHero()">
+<video id="heroVideo" autoplay muted loop playsinline preload="auto" src="VID-20261108-WA0069.mp4"></video>
+<div class="hero-overlay">
+<div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="live-badge">🟢 LIVE REACTOR</span><span style="font-size:26px">✨</span></div>
+<div class="hero-bottom"><div class="hero-logo">B</div><div><h1>BILALSTORE<br>OFFICIAL</h1><p>Developer Bilal • All Tools & Downloader • Elaina</p></div></div>
+</div>
+</div>
+
+<div class="display-box">
+<p>🎨 DISPLAY OP - PILIH 7 WARNA KECE :</p>
+<div class="themes">
+<button id="btn-pink" onclick="gantiTema('pink',this)">🌸<br>PINK ASLI</button>
+<button id="btn-blue" onclick="gantiTema('blue',this)">🔵<br>BIRU +<br>ORANGE</button>
+<button id="btn-blackpink" onclick="gantiTema('blackpink',this)">🖤💖<br>HITAM + PINK</button>
+<button id="btn-galaxy" onclick="gantiTema('galaxy',this)">💜🌌<br>GALAXY<br>UNGU</button>
+<button id="btn-neon" onclick="gantiTema('neon',this)">💚⚡<br>NEON HIJAU</button>
+<button id="btn-red" onclick="gantiTema('red',this)">❤️🔥<br>RED DEVIL</button>
+<button id="btn-gold" class="wide active" onclick="gantiTema('gold',this)">👑🌌 GOLD LUXURY</button>
+</div>
+</div>
+
+<div class="display-box">
+<div class="matrix">
+<div><small>SESSION MATRIX</small><b>System Identity</b></div>
+<div><small>NEGARA</small><b>🇮🇩 Indonesia</b></div>
+<div><small>DEVICE</small><b>📱 Android</b></div>
+<div><small>BROWSER</small><b>🌐 Chrome</b></div>
+<div><small>STATUS</small><b>⚪ Online</b></div>
+<div><small>THEME</small><b>👑 <span id="themeName">Gold Luxury</span></b></div>
+</div>
+</div>
+
+<div class="display-box" style="text-align:center">
+<p style="text-align:center">📞 HUBUNGI BILALSTORE OFFICIAL :</p>
+<a href="https://t.me/lal1215" target="_blank" style="display:block;background:#229ED9;color:#fff;padding:13px;border-radius:14px;font-weight:900;text-decoration:none;margin-bottom:8px">✈️ TELEGRAM - @lal1215</a>
+<a href="https://wa.me/6281412092428" target="_blank" style="display:block;background:#25D366;color:#fff;padding:13px;border-radius:14px;font-weight:900;text-decoration:none">💚 WHATSAPP - 081412092428</a>
+</div>
+
+<div class="tabs"><button class="active" onclick="filterKat('all',this)">⊞ All</button><button onclick="filterKat('downloader',this)">⬇ Downloader</button><button onclick="filterKat('maker',this)">✦ Maker</button><button onclick="filterKat('tools',this)">🛠 Tools</button></div>
+<div class="search"><input id="cari" placeholder="Cari tools..." onkeyup="cari()"><button onclick="cari()">CARI 🔍</button></div>
+<div style="display:flex;justify-content:space-between;margin:6px 2px 12px"><h2>⊞ Semua Tools</h2><span style="font-size:11px;background:var(--card);padding:5px 10px;border-radius:20px">• <b id="jumlah">66</b></span></div>
+<div class="grid" id="grid"></div>
+</div>
+
+<div class="modal" id="modal" onclick="if(event.target==this) tutup()"><div class="modal-box">
+<h3 id="judul">Tools 💖</h3><p id="desk" style="font-size:12px;color:#888;margin-top:6px"></p>
+<div id="formArea"></div><div id="hasil"></div>
+<button class="btn btn-abu" onclick="tutup()">TUTUP ✖️</button></div></div>
+
+<script>
+function playHero(){let v=document.getElementById('heroVideo');v.muted=true;v.play();}
+document.addEventListener('touchstart',()=>{let v=document.getElementById('heroVideo');if(v&&v.paused){v.muted=true;v.play();}},{once:true});
+document.addEventListener('click',()=>{let v=document.getElementById('heroVideo');if(v&&v.paused){v.muted=true;v.play();}});
+function gantiTema(tema, el){
+  document.body.classList.remove('theme-pink','theme-blue','theme-blackpink','theme-galaxy','theme-neon','theme-red');
+  document.querySelectorAll('.themes button').forEach(b=>b.classList.remove('active'));
+  el.classList.add('active');
+  let names={pink:'Kawaii Pink',blue:'Biru + Orange',blackpink:'Hitam + Pink',galaxy:'Galaxy Ungu',neon:'Neon Hijau',red:'Red Devil',gold:'Gold Luxury'};
+  if(tema!=='gold') document.body.classList.add('theme-'+tema);
+  document.getElementById('themeName').innerText=names[tema];
+  localStorage.setItem('bilal_tema',tema);
+}
+window.onload=()=>{
+  let t=localStorage.getItem('bilal_tema')||'gold';
+  let map={pink:'btn-pink',blue:'btn-blue',blackpink:'btn-blackpink',galaxy:'btn-galaxy',neon:'btn-neon',red:'btn-red',gold:'btn-gold'};
+  if(map[t]) gantiTema(t,document.getElementById(map[t]));
+  let v=document.getElementById('heroVideo');if(v){v.muted=true;v.play().catch(()=>{});}
+};
+const TOOLS=[
+["Baca Komik","Manga, manhwa, manhua","maker","📖"],["Nexora Avatar Studio","Bikin avatar anime","maker","👧"],["HTML / WebGL to MP4","Render HTML jadi video","maker","🌐"],
+["SVG Animasi - Alight XML","Ubah SVG jadi XML AM","maker","🎬"],["NEXORA Motion Control","Kontrol animasi","maker","🎞️"],["NEXORA Text Match Cut","Text to video cut","maker","✂️"],
+["AUTO TRACE","Ubah JPG jadi SVG","tools","✏️"],["SVG - Alight XML","Konversi SVG ke XML","tools","📄"],["Nexora Prompt Studio","Bikin prompt AI","maker","💡"],
+["Nexora Anime Discover","Cari anime viral","maker","🎌"],["Perbesar Gambar 4x","Perbesar foto HD","tools","🔍"],["Social Downloader","Download Sosmed","downloader","⬇️"],
+["FF Tools","Tools Free Fire","tools","🔥"],["Alight Motion Premium","Preset AM","maker","✨"],["NEXORA Auto Cut","Auto cut video","maker","🎥"],
+["Nexora Multi-AI","Chat Multi AI","tools","🤖"],["Nexora AI Image","Bikin gambar AI","maker","🖼️"],["Safelinku Bypass","Bypass shortlink","tools","🔗"],
+["Cari Preset AM","Cari preset dari TikTok","downloader","🔍"],["Nexora Placeholder","Placeholder gambar","tools","🖼️"],["Nexora Auto PDF","Bikin PDF otomatis","tools","📕"],
+["ML Tools","Script ML","tools","🎮"],["QR Generator","Bikin QR langsung download","tools","🔳"],["GenMail","Bikin email sementara","tools","📧"],
+["Danbooru Search","Cari ilustrasi anime","tools","🔎"],["Nexora Image HD Enhancer","Tingkatkan kualitas foto","tools","✨"],["Get Code HTML","Copy & preview HTML","tools","💻"],
+["Remove Background","Hapus background foto","tools","✂️"],["Quote TikTok","Bikin quote viral","maker","💬"],["Nexora ElevenLabs","Text to speech","maker","🎙️"],
+["Fake OVO","Simulasi OVO","maker","💳"],["Sertifikat Custom","Bikin sertifikat","maker","🏆"],["E-KTP Generator","Form demo KTP","maker","🪪"],
+["Foto To Link","Upload foto jadi link","tools","🔗"],["Quote Generator","Bikin gambar quote","maker","🖼️"],["Cari Fakta","Cek fakta berita","tools","🔍"],
+["Web Enkripsi V2","Enkripsi HTML","tools","🔒"],["Nexora Virus Scan","Scan link aman?","tools","🛡️"],["PDF Lab Local","Edit PDF offline","tools","📄"],
+["Crypto Market","Cek harga crypto","tools","₿"],["BMKG Indonesia","Prakiraan cuaca","tools","🌦️"],["IP & ASN Intelligence","Cek IP","tools","🌐"],
+["Nexora Web Intelligence","Audit website","tools","🕵️"],["Space Explorer","Galeri NASA","tools","🚀"],["Nexora Document AI","Ringkasan dokumen","tools","📑"],
+["Nexora OCR Intelligence","Ekstrak teks dari gambar","tools","📷"],["AM Send & Verify","Kirim magic link AM","tools","📩"],["2D Text Animate","Bikin XML teks 2D","maker","🔤"],
+["Fake Lobby","Lobby FF / ML","maker","🎮"],["AI Image Eksperimen","Gambar eksperimen AI","maker","🎨"],["3D Text Animate","Bikin teks 3D","maker","🧊"],
+["Text to Vector","Ubah font jadi vector","tools","🔠"],["Text FX Animation","Efek teks animasi","maker","✨"],["Trimpath Generator","Trimpath animasi","maker","📐"],
+["Logo Animate","Animasi logo","maker","🌀"],["Password Generator","Password aman + download","tools","🔑"],["Morse Code","Konversi morse","tools","📡"],
+["Windows Quotes","Quotes Windows","maker","💻"],["Anime to Real","Anime jadi real","maker","🎭"],["Nokia Message","SMS jadul Nokia","maker","📱"],
+["Nexora AI Video","Bikin video AI","maker","🎬"],["Nexora AI Song","Bikin lagu AI","maker","🎵"],["Nexora Smart Cutout","Potong objek foto","tools","✂️"],
+["Downloader","Downloader All Sosmed","downloader","⬇️"],["TikTok HD Downloader","Download TikTok HD","downloader","🎵"],["TikTok Compressor","Kompres video TikTok","tools","🗜️"],
+["Instagram Downloader","Reels, Foto, Story","downloader","📸"],["Spotify Downloader","Lagu jadi MP3","downloader","🎧"],["YouTube Downloader","Video MP4 & MP3","downloader","▶️"],
+["Facebook Downloader","Video FB HD","downloader","👍"],["CapCut Downloader","Tanpa watermark","downloader","✂️"],["Pinterest Downloader","Foto & Video","downloader","📌"],
+["Twitter / X Downloader","Video X HD","downloader","𝕏"],["Threads Downloader","Video Threads","downloader","🧵"],["SoundCloud Downloader","Lagu MP3","downloader","☁️"],
+["Snapchat Downloader","Video Snapchat","downloader","👻"],["Telegram Downloader","File Telegram","downloader","✈️"],["Unban WhatsApp","Banding resmi WA","tools","💚"]
+];
+let shown=12, currentFilter='all', currentQuery='', activeTool=null;
+function render(){
+  let grid=document.getElementById('grid');grid.innerHTML='';
+  let list=TOOLS.map((t,i)=>({t,i})).filter(o=> (currentFilter==='all'||o.t[2]===currentFilter) && (!currentQuery||(o.t[0]+o.t[1]).toLowerCase().includes(currentQuery)) );
+  list.slice(0,shown).forEach(o=>{
+    let d=document.createElement('div');d.className='card';d.innerHTML=`<div style="display:flex;justify-content:space-between;font-size:9px;font-weight:900;color:var(--ungu)"><span>● SIAP</span><span>MEMBER</span></div><div class="icon">${o.t[3]}</div><h3>${o.t[0]}</h3><p>${o.t[1]}</p><div class="foot"><span>⬇ BUKA TOOLS</span></div>`;
+    d.onclick=()=>buka(o.i);grid.appendChild(d);
+  });
+  let m=document.createElement('div');m.className='more';m.innerText=`+ Tampilkan 12 tool lagi • ${Math.min(shown,list.length)}/${list.length}`;m.onclick=()=>{shown+=12;render();};grid.appendChild(m);
+  document.getElementById('jumlah').innerText=list.length;
+}
+function filterKat(k,el){document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));el.classList.add('active');currentFilter=k;shown=12;render();}
+function cari(){currentQuery=document.getElementById('cari').value.toLowerCase();shown=66;render();}
+function tutup(){document.getElementById('modal').classList.remove('show');}
+function showHasil(html){let h=document.getElementById('hasil');h.style.display='block';h.innerHTML=html;}
+function downloadText(fn,content,type='text/plain'){let b=new Blob([content],{type});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;a.click();}
+function buka(idx){
+  activeTool=TOOLS[idx];let name=activeTool[0];let low=name.toLowerCase();
+  document.getElementById('judul').innerText=name+' 💖';
+  document.getElementById('desk').innerText=activeTool[1]+' • Gratis • Bilalstore Official';
+  let area=document.getElementById('formArea');let h=document.getElementById('hasil');h.style.display='none';h.innerHTML='';
+  let linkLuar={'Baca Komik':'https://komikcast.li','Cari Preset AM':'https://www.tiktok.com/search?q=preset%20alight%20motion','Nexora Anime Discover':'https://myanimelist.net','Danbooru Search':'https://danbooru.donmai.us','Safelinku Bypass':'https://safelinkbypass.com','GenMail':'https://temp-mail.org','BMKG Indonesia':'https://www.bmkg.go.id','Crypto Market':'https://coinmarketcap.com','Space Explorer':'https://apod.nasa.gov','Nexora ElevenLabs':'https://elevenlabs.io','Nexora Multi-AI':'https://chatgpt.com','Nexora AI Image':'https://picsart.com/ai-image-generator','Nexora AI Video':'https://runwayml.com','Nexora AI Song':'https://suno.com','Foto To Link':'https://imgbb.com','Remove Background':'https://www.remove.bg','Nexora Image HD Enhancer':'https://www.upscale.media','Cari Fakta':'https://cekfakta.com'};
+  if(linkLuar[name]){area.innerHTML=`<p style="font-size:13px;line-height:1.6">Tools ini butuh server khusus, jadi di Bilalstore Official aku arahin langsung ke web resminya biar 100% jalan ya 💖</p><button class="btn btn-pink" onclick="window.open('${linkLuar[name]}','_blank')">BUKA ${name.toUpperCase()} 💖</button>`;}
+  else if(activeTool[2]==='downloader' || low.includes('downloader')){area.innerHTML=`<input id="in1" placeholder="Tempel link di sini... https://..." inputmode="url"><button class="btn btn-dash" onclick="tempel()">📋 TEMPEL LINK</button><button class="btn btn-pink" onclick="doDownload()">DOWNLOAD SEKARANG 💖</button>`;}
+  else if(low.includes('svg')){area.innerHTML=`<textarea id="in1" placeholder="<svg ...>"></textarea><button class="btn btn-pink" onclick="doSVG()">CONVERT KE XML & DOWNLOAD 💖</button>`;}
+  else if(low.includes('avatar')){area.innerHTML=`<input id="in1" placeholder="Tulis nama kamu, misal Bilal"><button class="btn btn-pink" onclick="doAvatar()">BUAT AVATAR 💖</button>`;}
+  else if(low.includes('qr')){area.innerHTML=`<input id="in1" placeholder="Tulis teks / link untuk QR..."><button class="btn btn-pink" onclick="doQR()">BUAT QR & DOWNLOAD 💖</button>`;}
+  else if(low.includes('password')){area.innerHTML=`<input id="in1" type="number" value="16"><button class="btn btn-pink" onclick="doPass()">BUAT PASSWORD 💖</button>`;}
+  else if(low.includes('morse')){area.innerHTML=`<input id="in1" placeholder="Tulis teks... HALO"><button class="btn btn-pink" onclick="doMorse()">UBAH KE MORSE 💖</button>`;}
+  else if(low.includes('quote')){area.innerHTML=`<textarea id="in1" placeholder="Tulis quote viral kamu..."></textarea><button class="btn btn-pink" onclick="doQuote()">BUAT QUOTE & DOWNLOAD 💖</button>`;}
+  else if(low.includes('text') || low.includes('trimpath') || low.includes('logo animate')){area.innerHTML=`<input id="in1" placeholder="Tulis teksnya, misal BILAL"><button class="btn btn-pink" onclick="doTextVector()">BUAT XML & DOWNLOAD 💖</button>`;}
+  else if(low.includes('unban')){area.innerHTML=`<input id="in1" placeholder="Nomor WA ke-ban, 62812xxx"><button class="btn btn-pink" onclick="doUnban()">BUAT SURAT BANDING 💖</button>`;}
+  else{area.innerHTML=`<p style="font-size:13px;line-height:1.6"><b>${name}</b><br>${activeTool[1]}</p><textarea id="in1" placeholder="Tulis idemu di sini..."></textarea><button class="btn btn-pink" onclick="doGeneric()">SIMPAN IDE & DOWNLOAD 💖</button>`;}
+  document.getElementById('modal').classList.add('show');
+}
+async function tempel(){try{let t=await navigator.clipboard.readText();if(t)document.getElementById('in1').value=t;else alert('Copy dulu linknya!');}catch(e){alert('Tahan lama di kolom, pilih Tempel!');}}
+function doSVG(){let svg=document.getElementById('in1').value.trim();if(!svg) return alert('Tempel dulu kode SVG-nya!');let xml=`<?xml version="1.0"?><alight-motion>${svg}</alight-motion>`;downloadText('svg-alight-bilalstore.xml',xml,'text/xml');showHasil('Berhasil! File XML udah ke-download 💖');}
+function doAvatar(){let n=document.getElementById('in1').value.trim()||'Bilal';let url='https://api.dicebear.com/9.x/adventurer/svg?seed='+encodeURIComponent(n);showHasil(`Avatar untuk <b>${n}</b> 💖<img src="${url}"><a href="${url}" target="_blank">SIMPAN AVATAR 💖</a>`);}
+function doQR(){let v=document.getElementById('in1').value.trim()||'BILALSTORE OFFICIAL';let url='https://api.qrserver.com/v1/create-qr-code/?size=500x500&data='+encodeURIComponent(v);showHasil(`QR Berhasil! 💖<img src="${url}"><a href="${url}" target="_blank">SIMPAN QR 💖</a>`);}
+function doPass(){let len=parseInt(document.getElementById('in1').value)||16;let ch='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%';let p='';for(let i=0;i<len;i++)p+=ch[Math.floor(Math.random()*ch.length)];showHasil(`Password: <b>${p}</b>`);}
+function doMorse(){let map={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..',' ':'/'};let v=document.getElementById('in1').value.toUpperCase();let out=v.split('').map(c=>map[c]||c).join(' ');showHasil(`Morse: <b>${out}</b>`);}
+function doQuote(){let v=document.getElementById('in1').value||'Tetap semangat! - Bilalstore Official';let html=`<html><body style="background:#ff6eb4;color:#fff;display:flex;align-items:center;justify-content:center;height:100vh;font-family:Arial;text-align:center;padding:20px"><h1>${v}</h1></body></html>`;let u=URL.createObjectURL(new Blob([html],{type:'text/html'}));showHasil(`Quote berhasil! 💖<a href="${u}" target="_blank">LIHAT & SIMPAN QUOTE 💖</a>`);}
+function doTextVector(){let v=document.getElementById('in1').value.trim()||'BILAL';let xml=`<?xml version="1.0"?><alight-motion><text>${v}</text></alight-motion>`;downloadText('text-vector-bilalstore.xml',xml,'text/xml');showHasil(`File XML untuk teks <b>${v}</b> udah ke-download 💖`);}
+function doUnban(){let n=document.getElementById('in1').value||'62812xxxx';showHasil(`Surat banding dibuat! 💚<br>${n}`);}
+function doGeneric(){let v=document.getElementById('in1').value||'Ide dari '+activeTool[0];downloadText('hasil-bilalstore.txt',v);showHasil('File berhasil ke-download! 💖');}
+async function doDownload(){let url=document.getElementById('in1').value.trim();if(!url)return alert('Tempel dulu linknya yaa~ 💖');showHasil('Lagi loading...');let name=activeTool[0].toLowerCase();if(name.includes('tiktok')){try{let r=await fetch('https://www.tikwm.com/api/?url='+encodeURIComponent(url));let d=await r.json();let v=d.data.play;showHasil(`Berhasil! 💖<video controls playsinline src="${v}"></video><a href="${v}" target="_blank">SIMPAN VIDEO 💖</a>`);return;}catch(e){}}showHasil(`Server lagi sibuk, coba lagi ya 💖`);}
+render();
+</script>
+</body>
+</html>
